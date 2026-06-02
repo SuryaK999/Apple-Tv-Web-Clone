@@ -182,11 +182,3 @@ Contact
 Maintainer: SuryaK999
 - GitHub: https://github.com/SuryaK999
 
-If you'd like, I can:
-- Add screenshots to the README (drop images into /images first)
-- Add a GitHub Pages workflow and a live demo link
-- Add a license file (choose one)
-
----
-
-Thank you for creating and sharing this project — it’s a great front-end exercise and a visually pleasing demo of modern CSS and layout skills.
